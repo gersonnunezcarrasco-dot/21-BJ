@@ -7,25 +7,33 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		985C925B2F706F2200DE4C7F /* GameHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = 985C925A2F706F2200DE4C7F /* GameHUD.swift */; };
 		987584762F5119670046C1A7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987584752F5119670046C1A7 /* AppDelegate.swift */; };
-		987584782F5119670046C1A7 /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 987584772F5119670046C1A7 /* GameScene.sks */; };
-		9875847A2F5119670046C1A7 /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = 987584792F5119670046C1A7 /* Actions.sks */; };
 		9875847C2F5119670046C1A7 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9875847B2F5119670046C1A7 /* GameScene.swift */; };
 		9875847E2F5119670046C1A7 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9875847D2F5119670046C1A7 /* GameViewController.swift */; };
 		987584812F5119670046C1A7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9875847F2F5119670046C1A7 /* Main.storyboard */; };
 		987584832F5119770046C1A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 987584822F5119770046C1A7 /* Assets.xcassets */; };
+		9875848D2F511AFC0046C1A7 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9875848C2F511AFC0046C1A7 /* Card.swift */; };
+		987584912F5127670046C1A7 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987584902F5127670046C1A7 /* Deck.swift */; };
+		987584942F6382D50046C1A7 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987584932F6382D50046C1A7 /* Player.swift */; };
+		987584972F6383120046C1A7 /* CardNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987584962F6383120046C1A7 /* CardNode.swift */; };
+		9875849A2F687EB00046C1A7 /* Blackjack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987584992F687EB00046C1A7 /* Blackjack.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		985C925A2F706F2200DE4C7F /* GameHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHUD.swift; sourceTree = "<group>"; };
 		987584722F5119670046C1A7 /* Blackjack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Blackjack.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		987584752F5119670046C1A7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		987584772F5119670046C1A7 /* GameScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = GameScene.sks; sourceTree = "<group>"; };
-		987584792F5119670046C1A7 /* Actions.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Actions.sks; sourceTree = "<group>"; };
 		9875847B2F5119670046C1A7 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
 		9875847D2F5119670046C1A7 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
 		987584802F5119670046C1A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		987584822F5119770046C1A7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		987584842F5119770046C1A7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9875848C2F511AFC0046C1A7 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		987584902F5127670046C1A7 /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		987584932F6382D50046C1A7 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		987584962F6383120046C1A7 /* CardNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardNode.swift; sourceTree = "<group>"; };
+		987584992F687EB00046C1A7 /* Blackjack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Blackjack.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -39,6 +47,33 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		985C92572F706D3400DE4C7F /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				987584932F6382D50046C1A7 /* Player.swift */,
+				987584902F5127670046C1A7 /* Deck.swift */,
+				9875848C2F511AFC0046C1A7 /* Card.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		985C92582F706D7500DE4C7F /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				987584992F687EB00046C1A7 /* Blackjack.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		985C92592F706D9800DE4C7F /* View */ = {
+			isa = PBXGroup;
+			children = (
+				987584962F6383120046C1A7 /* CardNode.swift */,
+				985C925A2F706F2200DE4C7F /* GameHUD.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
 		987584692F5119670046C1A7 = {
 			isa = PBXGroup;
 			children = (
@@ -58,9 +93,10 @@
 		987584742F5119670046C1A7 /* Blackjack */ = {
 			isa = PBXGroup;
 			children = (
+				985C92592F706D9800DE4C7F /* View */,
+				985C92582F706D7500DE4C7F /* Controller */,
+				985C92572F706D3400DE4C7F /* Model */,
 				987584752F5119670046C1A7 /* AppDelegate.swift */,
-				987584772F5119670046C1A7 /* GameScene.sks */,
-				987584792F5119670046C1A7 /* Actions.sks */,
 				9875847B2F5119670046C1A7 /* GameScene.swift */,
 				9875847D2F5119670046C1A7 /* GameViewController.swift */,
 				9875847F2F5119670046C1A7 /* Main.storyboard */,
@@ -128,9 +164,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				987584812F5119670046C1A7 /* Main.storyboard in Resources */,
-				987584782F5119670046C1A7 /* GameScene.sks in Resources */,
 				987584832F5119770046C1A7 /* Assets.xcassets in Resources */,
-				9875847A2F5119670046C1A7 /* Actions.sks in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -141,9 +175,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9875849A2F687EB00046C1A7 /* Blackjack.swift in Sources */,
 				9875847C2F5119670046C1A7 /* GameScene.swift in Sources */,
 				9875847E2F5119670046C1A7 /* GameViewController.swift in Sources */,
+				987584972F6383120046C1A7 /* CardNode.swift in Sources */,
+				985C925B2F706F2200DE4C7F /* GameHUD.swift in Sources */,
+				987584912F5127670046C1A7 /* Deck.swift in Sources */,
 				987584762F5119670046C1A7 /* AppDelegate.swift in Sources */,
+				987584942F6382D50046C1A7 /* Player.swift in Sources */,
+				9875848D2F511AFC0046C1A7 /* Card.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
